@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Invitación a Alex's &amp; Alan's Birthday Party: martes 22 de diciembre, 3:30 p.m., Casita de Alex, Tepic.">
+<meta name="theme-color" content="#F1EDE2">
+<title>Alex's &amp; Alan's Birthday Party</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Great+Vibes&family=Libre+Bodoni:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="card">
+  <div class="wrap">
+  <section class="stage" aria-labelledby="titulo">
+    <span class="piece p-line" style="--d:.1s" aria-hidden="true"><img src="assets/line.png" alt="" draggable="false"></span>
+    <span class="piece p-line-l" style="--d:.1s" aria-hidden="true"><img src="assets/line-left.png" alt="" draggable="false"></span>
+    <span class="piece p-bow" style="--d:.1s" aria-hidden="true"><img src="assets/bow.png" alt="" draggable="false"></span>
+    <span class="piece p-star-tl" style="--d:.7s;--td:0s;--rot:-6deg" aria-hidden="true"><img src="assets/star-tl.png" alt="" class="tw" draggable="false"></span>
+    <span class="piece p-star-r" style="--d:.9s;--td:-1.2s;--rot:6deg" aria-hidden="true"><img src="assets/star-r.png" alt="" class="tw" draggable="false"></span>
+    <span class="piece p-balloons" style="--d:.6s;--td:-.8s;--rot:1.6deg;--lift:14px" aria-hidden="true"><img src="assets/balloons.png" alt="" class="fl bal" draggable="false"></span>
+    <span class="piece p-star-chrome" style="--d:1s;--td:-2s;--rot:-5deg;--lift:8px" aria-hidden="true"><img src="assets/star-chrome.png" alt="" class="fl" draggable="false"></span>
+    <span class="piece p-star-small" style="--d:1.1s;--td:-.5s;--rot:8deg" aria-hidden="true"><img src="assets/star-small.png" alt="" class="tw" draggable="false"></span>
+    <span class="piece p-star-tiny" style="--d:1.2s;--td:-1.8s;--rot:-8deg" aria-hidden="true"><img src="assets/star-tiny.png" alt="" class="tw" draggable="false"></span>
+    <span class="piece p-star-silver-1" style="--d:1.15s;--td:-2.6s;--rot:5deg" aria-hidden="true"><img src="assets/star-silver-1.png" alt="" class="tw" draggable="false"></span>
+    <span class="piece p-star-silver-2" style="--d:1.3s;--td:-1s;--rot:-5deg" aria-hidden="true"><img src="assets/star-silver-2.png" alt="" class="tw" draggable="false"></span>
+    <span class="piece p-star-bl" style="--d:1.4s;--td:-3s;--rot:6deg" aria-hidden="true"><img src="assets/star-bl.png" alt="" class="tw" draggable="false"></span>
+    <span class="piece p-photo" style="--d:.5s" aria-hidden="true">
+      <img src="assets/photo.png" alt="" draggable="false">
+      <span class="glow" style="left:48.8%;top:2.1%"></span>
+      <span class="glow" style="left:59.2%;top:2.4%;--g:-.9s"></span>
+      <span class="sub" style="left:22.2%;top:15.6%;width:5.8%"><img class="sp" style="--td:0s" src="assets/sparkle-1.png" alt="" draggable="false"></span>
+      <span class="sub" style="left:23.4%;top:23.5%;width:9.2%"><img class="sp" style="--td:-1.3s" src="assets/sparkle-2.png" alt="" draggable="false"></span>
+    </span>
+
+    <div class="copy">
+      <p class="t hb" style="--d:.5s">Happy Birthday</p>
+      <h1 id="titulo" class="t n22" style="--d:.8s"><span>22</span></h1>
+      <p class="t names" style="--d:1.1s">Alex's &amp; Alan's</p>
+      <p class="t invite" style="--d:1.3s">te invitamos a celebrar<br>nuestro cumpleaños</p>
+      <div class="t details" style="--d:1.5s">
+        <p><time datetime="2026-12-22T15:30">Día: Martes 22 De Diciembre</time></p>
+        <p>Hora: 3:30 p.m.</p>
+        <p>lugar: Casita de Alex</p>
+      </div>
+      <address class="t addr" style="--d:1.7s"><a href="https://maps.app.goo.gl/nZXR8SzvGuzemn8C6" target="_blank" rel="noopener">P.Novillero 74A, Lomas de la Cruz, 63037 Tepic, Nay.</a></address>
+      <p class="t bring" style="--d:1.9s">Trae tu propio pisto</p>
+    </div>
+  </section>
+
+  <section class="rsvp" aria-labelledby="rsvp-titulo">
+    <h2 id="rsvp-titulo">Confirma tu asistencia</h2>
+    <p>Confírmanos si nos acompañas en este día especial.</p>
+    <!-- Para usar tu propio Formspree, cambia el ID al final de la URL de action (formspree.io/f/TU_ID) -->
+    <form action="https://formspree.io/f/xjygapew" method="POST" class="rsvp-form-container">
+      <div class="input-group">
+        <label for="nombre">Nombre Completo:</label>
+        <input type="text" id="nombre" name="Nombre" placeholder="Ej. Alan Andres" autocomplete="name" required>
+      </div>
+      <fieldset class="attend">
+        <legend>¿Nos acompañas?</legend>
+        <div class="attend-options">
+          <label class="opt"><input type="radio" name="Asistencia" value="Sí vendrá" required><span>Sí, ahí estaré</span></label>
+          <label class="opt"><input type="radio" name="Asistencia" value="No vendrá" required><span>No podré ir</span></label>
+        </div>
+      </fieldset>
+      <button type="submit" class="rsvp-submit-btn">¡Confirmar Asistencia!</button>
+    </form>
+  </section>
+  </div>
+
+  <!-- ===== Dress Code ===== -->
+  <section class="dress" aria-labelledby="dress-titulo">
+    <span class="dress-star dress-star-l" aria-hidden="true"><img class="tw" style="--td:-.6s;--rot:-6deg" src="assets/star-silver-2.png" alt="" draggable="false"></span>
+    <span class="dress-star dress-star-r" aria-hidden="true"><img class="fl" style="--td:-1.4s;--rot:5deg;--lift:6px" src="assets/star-chrome.png" alt="" draggable="false"></span>
+    <h2 id="dress-titulo" class="dress-title" data-r>Dress Code</h2>
+    <p class="dress-sub" data-r>Código de Vestimenta</p>
+    <!-- Texto editable: cambia este párrafo por el mensaje que quieras -->
+    <p class="dress-text" data-r>Para vernos increíbles juntos, te invitamos a vestir en tonos blanco, plateado, gris o negro. ¡Elige tu favorito de la paleta!</p>
+    <div class="palette" data-r>
+      <!-- Paleta de blanco (izquierda) a negro (derecha). Para cambiar un tono edita su --c y el texto del hex -->
+      <ul class="swatches" aria-label="Paleta de colores, de blanco a negro">
+        <li class="sw light" style="--c:#FFFFFF;--i:0" tabindex="0"><span class="hex">#FFFFFF</span></li>
+        <li class="sw light" style="--c:#E2E2E2;--i:1" tabindex="0"><span class="hex">#E2E2E2</span></li>
+        <li class="sw light" style="--c:#C6C6C6;--i:2" tabindex="0"><span class="hex">#C6C6C6</span></li>
+        <li class="sw light" style="--c:#AAAAAA;--i:3" tabindex="0"><span class="hex">#AAAAAA</span></li>
+        <li class="sw" style="--c:#8D8D8D;--i:4" tabindex="0"><span class="hex">#8D8D8D</span></li>
+        <li class="sw dark" style="--c:#717171;--i:5" tabindex="0"><span class="hex">#717171</span></li>
+        <li class="sw dark" style="--c:#555555;--i:6" tabindex="0"><span class="hex">#555555</span></li>
+        <li class="sw dark" style="--c:#383838;--i:7" tabindex="0"><span class="hex">#383838</span></li>
+        <li class="sw dark" style="--c:#1C1C1C;--i:8" tabindex="0"><span class="hex">#1C1C1C</span></li>
+        <li class="sw dark" style="--c:#000000;--i:9" tabindex="0"><span class="hex">#000000</span></li>
+      </ul>
+      <p class="scale" aria-hidden="true"><span>Blanco</span><span>Negro</span></p>
+    </div>
+  </section>
+</main>
+<audio id="bgm" src="assets/cancion-22.mp3" loop preload="auto" playsinline></audio>
+<script src="script.js" defer></script>
+</body>
+</html>
